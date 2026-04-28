@@ -37,3 +37,4 @@ To keep the repository lightweight, the primary ratings dataset is **not** inclu
  
 ## 📜 License
 This project is for educational purposes as part of a Python development portfolio.  
+![Image Alt](https://github.com/bhaVana0211/Movie-Recommendation-System/blob/1aac86fc70293bcf00217da15cd176d6a6f871ca/Screenshot%202026-04-27%20234727.png)
